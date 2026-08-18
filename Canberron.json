@@ -23154,7 +23154,7 @@
             "piercing",
             "slashing"
           ],
-          "note": "damage from nonmagical attacks",
+          "note": "from nonmagical attacks",
           "cond": true
         }
       ],
@@ -30191,6 +30191,203 @@
             "{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}6 ({@damage 1d6 + 3}) piercing damage, or 7 ({@damage 1d8 + 3}) piercing damage if used with two hands to make a melee attack."
           ]
         }
+      ]
+    },
+    {
+      "name": "Dullahan",
+      "source": "Canberron",
+      "size":
+      [
+        "M"
+      ],
+      "type": "undead",
+      "alignment":
+      [
+        "C",
+        "E"
+      ],
+      "ac":
+      [
+        {
+          "ac": 16,
+          "from":
+          [
+            "{@item breastplate|XPHB}"
+          ]
+        }
+      ],
+      "speed":
+      {
+        "walk": 30
+      },
+      "str": 18,
+      "dex": 14,
+      "con": 16,
+      "int": 11,
+      "wis": 15,
+      "cha": 16,
+      "save":
+      {
+        "con": "+7"
+      },
+      "skill":
+      {
+        "perception": "+6"
+      },
+      "resist":
+      [
+        "cold",
+        "necrotic",
+        "poison"
+      ],
+      "conditionImmune":
+      [
+        "blinded",
+        "charmed",
+        "deafened",
+        "frightened",
+        "poisoned"
+      ],
+      "senses":
+      [
+        "darkvision 60 ft. (only while it has a head)",
+        "truesight 15 ft."
+      ],
+      "passive": 16,
+      "languages":
+      [
+        "understands Common plus one other language but can't speak"
+      ],
+      "cr": "10",
+      "trait":
+      [
+        {
+          "name": "Headless Knight",
+          "entries":
+          [
+            "If the dullahan is reduced to 0 hit points, it doesn't die or fall {@condition unconscious}."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (2/Day)",
+          "entries":
+          [
+            "If the dullahan fails a saving throw, it can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Mounted Adept",
+          "entries":
+          [
+            "While mounted and without the {@condition Incapacitated|XPHB} condition, the dullahan and its mount have {@variantrule Advantage|XPHB} on Dexterity saving throws, and the dullahan can force an attack targeted at its mount to target the dullahan instead."
+          ]
+        },
+        {
+          "name": "Terrorizer",
+          "entries":
+          [
+            "The dullahan has {@variantrule Advantage|XPHB} on attack rolls against targets that have the {@condition Frightened|XPHB} condition."
+          ]
+        },
+        {
+          "name": "Unusual Nature",
+          "entries":
+          [
+            "The dullahan doesn't require air, food, drink, or sleep."
+          ]
+        }
+      ],
+      "action":
+      [
+        {
+          "name": "Multiattack",
+          "entries":
+          [
+            "The dullahan makes two attacks, using Beheading Blade."
+          ]
+        },
+        {
+          "name": "Beheading Blade",
+          "entries":
+          [
+            "{@atkr m} {@hit 8}, reach 5 ft. {@h}9 ({@damage 1d10 + 4}) Slashing damage plus 11 ({@damage 2d10}) Necrotic damage. If the target is reduced to 0 {@variantrule Hit Points|XPHB} by this attack, it dies and its head is lopped off. The head rises as a Death's Head in the space of the target's corpse or in the nearest unoccupied space. The head is under the dullahan's control. The dullahan can control no more than four heads at a time."
+          ]
+        }
+      ],
+      "legendaryHeader":
+      [
+        "Legendary Action Uses: 3. Immediately after another creature's turn, the dullahan can expend a use to take one of the following actions. The dullahan regains all expended uses at the start of each of its turns."
+      ],
+      "legendary":
+      [
+        {
+          "name": "Attack",
+          "entries":
+          [
+            "The dullahan makes one attack."
+          ]
+        },
+        {
+          "name": "Frightful Presence (Costs 2 Actions)",
+          "entries":
+          [
+            "Each creature of the dullahan's choice within 30 feet of it must succeed on a {@dc 15} Wisdom saving throw or become {@condition frightened} of the dullahan until the end of its next turn."
+          ]
+        },
+        {
+          "name": "Head Hunt (Costs 3 Actions)",
+          "entries":
+          [
+            "The dullahan moves up to its speed without provoking opportunity attacks and makes one Battleaxe attack with advantage. If the attack hits, but is not a critical hit, the attack deals an extra 27 ({@damage 6d8}) necrotic damage."
+          ]
+        },
+        {
+          "name": "Head (Costs 3 Actions)",
+          "entries":
+          [
+            "The dullahan uses its head."
+          ]
+        }
+      ],
+      "environment":
+      [
+        "grassland",
+        "hill",
+        "urban"
+      ],
+      "senseTags":
+      [
+        "D",
+        "U"
+      ],
+      "actionTags":
+      [
+        "Multiattack"
+      ],
+      "languageTags":
+      [
+        "C",
+        "CS",
+        "X"
+      ],
+      "damageTags":
+      [
+        "N",
+        "S",
+        "Y"
+      ],
+      "miscTags":
+      [
+        "MA",
+        "RA"
+      ],
+      "conditionInflict":
+      [
+        "frightened"
+      ],
+      "savingThrowForced":
+      [
+        "constitution"
       ]
     }
   ]
