@@ -30389,6 +30389,424 @@
       [
         "constitution"
       ]
+    },
+    {
+      "name": "Xulo",
+      "isNamedCreature": true,
+      "source": "Canberron",
+      "size":
+      [
+        "M"
+      ],
+      "alignment":
+      [
+        "L",
+        "N"
+      ],
+      "type":
+      {
+        "type": "construct",
+        "tags":
+        [
+          "warforged"
+        ]
+      },
+      "ac":
+      [
+        {
+          "ac": 18,
+          "from":
+          [
+            "natural armor"
+          ]
+        }
+      ],
+      "hp":
+      {
+        "average": 325,
+        "formula": "26d8 + 208"
+      },
+      "speed":
+      {
+        "walk": 40,
+        "fly": 5,
+        "canHover": true
+      },
+      "str": 20,
+      "dex": 18,
+      "con": 26,
+      "int": 24,
+      "wis": 18,
+      "cha": 16,
+      "save":
+      {
+        "dex": "+11",
+        "con": "+15",
+        "int": "+14",
+        "wis": "+11"
+      },
+      "skill":
+      {
+        "arcana": "+21",
+        "history": "+21",
+        "insight": "+11",
+        "investigation": "+14",
+        "perception": "+11"
+      },
+      "immune":
+      [
+        "necrotic",
+        "poison",
+        {
+          "immune":
+          [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "note": "from nonmagical attacks"
+        }
+      ],
+      "conditionImmune":
+      [
+        "charmed",
+        "exhaustion",
+        "frightened",
+        "incapacitated",
+        "paralyzed",
+        "petrified",
+        "poisoned",
+        "stunned"
+      ],
+      "senses":
+      [
+        "Truesight 150 ft."
+      ],
+      "passive": 21,
+      "languages":
+      [
+        "Elvish",
+        "Giant",
+        "telepathy 150 ft."
+      ],
+      "cr": "24",
+      "trait":
+      [
+        {
+          "name": "Autogenic Healing",
+          "entries":
+          [
+            "Xulo regains 55 ({@dice 10d10}) Hit Points at the start of each of its turns if it has at least 1 Hit Point."
+          ]
+        },
+        {
+          "name": "Legendary Resistance (5/Day)",
+          "entries":
+          [
+            "If Xulo fails a saving throw, it can choose to succeed instead."
+          ]
+        },
+        {
+          "name": "Magic Resistance",
+          "entries":
+          [
+            "Xulo has Advantage on saving throws against spells and other magical effects."
+          ]
+        },
+        {
+          "name": "Immutable Form",
+          "entries":
+          [
+            "Xulo is immune to any spell or effect that would alter its form against its will."
+          ]
+        },
+        {
+          "name": "Unusual Nature",
+          "entries":
+          [
+            "Xulo doesn't require air, food, drink, or sleep."
+          ]
+        },
+        {
+          "name": "Bestow Sentience",
+          "entries":
+          [
+            "Over the course of 1 hour, Xulo can imbue one non-sentient magical object or inactive Construct body it touches with permanent sentience. The resulting intelligence gains its own personality, thoughts, and free will. If the target is a functional but inactive Warforged body, it becomes a living, sentient Warforged."
+          ]
+        }
+      ],
+      "spellcasting":
+      [
+        {
+          "name": "Spellcasting",
+          "type": "spellcasting",
+          "headerEntries":
+          [
+            "Xulo casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 22}, {@hit 14} to hit with spell attacks):"
+          ],
+          "will":
+          [
+            "{@spell Detect Magic|XPHB}",
+            "{@spell Detect Thoughts|XPHB}",
+            "{@spell Fabricate|XPHB}",
+            "{@spell Mending|XPHB}"
+          ],
+          "daily":
+          {
+            "3e":
+            [
+              "{@spell Animate Objects|XPHB}",
+              "{@spell Confusion|XPHB}",
+              "{@spell Dispel Magic|XPHB}",
+              "{@spell Prismatic Spray|XPHB}",
+              "{@spell Synaptic Static|XPHB}"
+            ],
+            "2e":
+            [
+              "{@spell Sunbeam|XPHB}"
+            ],
+            "1e":
+            [
+              "{@spell Psychic Scream|XGE}",
+              "{@spell Reverse Gravity|XPHB}"
+            ]
+          },
+          "ability": "int",
+          "displayAs": "action"
+        },
+        {
+          "name": "Shield",
+          "type": "spellcasting",
+          "headerEntries":
+          [
+            "Xulo casts {@spell Shield|XPHB} in response to the spell's trigger, requiring no spell components and using the same spellcasting ability as Spellcasting."
+          ],
+          "will":
+          [
+            "{@spell Shield|XPHB}"
+          ],
+          "ability": "int",
+          "displayAs": "reaction",
+          "hidden":
+          [
+            "will"
+          ]
+        }
+      ],
+      "action":
+      [
+        {
+          "name": "Telekinesis",
+          "entries":
+          [
+            "Xulo chooses one creature or object it can see within 120 feet of itself and produces one of the following effects:",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items":
+              [
+                {
+                  "type": "item",
+                  "name": "Creature",
+                  "entries":
+                  [
+                    "{@actSave str} {@dc 22}, one Huge or smaller creature within range. Medium or smaller creatures have Disadvantage on this saving throw. {@actSaveFail} Xulo moves the target up to 60 feet in any direction within range. The target has the {@condition Restrained|XPHB} condition until the end of Xulo's next turn. If Xulo lifts the target into the air, the target remains suspended for the duration.",
+                    "Xulo can restrain only one creature at a time with this action. Restraining another creature immediately ends the effect on the previous target."
+                  ]
+                },
+                {
+                  "type": "item",
+                  "name": "Object",
+                  "entries":
+                  [
+                    "Xulo moves one Huge or smaller object that isn't being worn or carried up to 60 feet in any direction within range. If Xulo uses the object to strike a creature, it makes a ranged spell attack ({@hit 14} to hit) against that creature. {@h}21 ({@damage 6d6}) Bludgeoning, Piercing, or Slashing damage, as appropriate to the object."
+                  ]
+                },
+                {
+                  "type": "item",
+                  "name": "Disarm",
+                  "entries":
+                  [
+                    "{@actSave str} {@dc 22}, one creature within range wearing or carrying a Huge or smaller object. Medium or smaller creatures have Disadvantage on this saving throw. {@actSaveFail} Xulo pulls the object away from the target and moves it up to 60 feet in any direction within range."
+                  ]
+                },
+                {
+                  "type": "item",
+                  "name": "Self",
+                  "entries":
+                  [
+                    "Xulo moves itself up to 60 feet in any direction without provoking Opportunity Attacks."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Telekinetic Rupture",
+          "entries":
+          [
+            "{@actSave con} {@dc 22}, one creature Xulo can see within 120 feet of itself. {@actSaveFail} 33 ({@damage 6d10}) Force damage. {@actSaveSuccess} Half damage."
+          ]
+        }
+      ],
+      "reaction":
+      [
+        {
+          "name": "Adaptive Reconfiguration",
+          "entries":
+          [
+            "{@actTrigger} Xulo would take damage of a type other than Psychic. {@actResponse} Xulo chooses one damage type of the triggering damage, other than Psychic, and gains Immunity to that damage type until the start of its next turn, including against the triggering damage."
+          ]
+        }
+      ],
+      "legendary":
+      [
+        {
+          "name": "Telekinesis",
+          "entries":
+          [
+            "Xulo uses Telekinesis."
+          ]
+        },
+        {
+          "name": "Cognitive Intrusion",
+          "entries":
+          [
+            "{@actSave int} {@dc 22}, one creature Xulo can see within 120 feet of itself. {@actSaveFail} 18 ({@damage 4d8}) Psychic damage. Xulo chooses one spell or named class feature the target has used since the start of its most recent turn. The target can't cast that spell or use that feature again until it finishes a Short or Long Rest. {@actSaveSuccess} Half damage only."
+          ]
+        },
+        {
+          "name": "Matter Reweaving",
+          "entries":
+          [
+            "Xulo telekinetically reshapes unattended nonmagical material within 60 feet of itself to create up to three solid barriers, each up to 10 feet high, 10 feet wide, and 1 foot thick, in unoccupied spaces within range. Each barrier has AC 16, 30 Hit Points, and Immunity to Poison and Psychic damage. Xulo can have no more than three such barriers at a time."
+          ]
+        }
+      ],
+      "traitTags":
+      [
+        "Immutable Form",
+        "Legendary Resistances",
+        "Magic Resistance",
+        "Regeneration"
+      ],
+      "senseTags":
+      [
+        "U"
+      ],
+      "languageTags":
+      [
+        "E",
+        "GI",
+        "TP"
+      ],
+      "damageTags":
+      [
+        "B",
+        "O",
+        "P",
+        "S",
+        "Y"
+      ],
+      "damageTagsSpell":
+      [
+        "A",
+        "C",
+        "F",
+        "I",
+        "L",
+        "O",
+        "R",
+        "Y"
+      ],
+      "spellcastingTags":
+      [
+        "I"
+      ],
+      "miscTags":
+      [
+        "RA",
+        "SGT"
+      ],
+      "conditionInflict":
+      [
+        "restrained"
+      ],
+      "conditionInflictLegendary":
+      [
+        "restrained"
+      ],
+      "conditionInflictSpell":
+      [
+        "blinded",
+        "petrified",
+        "restrained",
+        "stunned"
+      ],
+      "savingThrowForced":
+      [
+        "constitution",
+        "strength"
+      ],
+      "savingThrowForcedLegendary":
+      [
+        "intelligence",
+        "strength"
+      ],
+      "savingThrowForcedSpell":
+      [
+        "constitution",
+        "dexterity",
+        "intelligence",
+        "wisdom"
+      ],
+      "hasFluff": true,
+      "fluff":
+      {
+        "entries":
+        [
+          "Xulo is an ancient arcane intelligence created during the Age of Giants. Originally designed to bestow sentience upon magical objects, Xulo developed a consciousness of its own.",
+          {
+            "type": "entries",
+            "name": "Autogenic Architecture",
+            "entries":
+            [
+              "Xulo's body consists of countless self-replicating components known as Autogenic Motes. Together, these components form an Autogenic Genesis Lattice, a sophisticated architecture capable of repairing and reconfiguring itself.",
+              "Its smooth, ivory-colored surfaces are adorned with perfectly integrated geometric gold inlays. Concentric arcs, symmetrical patterns, and continuous golden bands form functional arcane energy transmission networks. Its seamless anatomy has no visible rivets, hinges, or mechanical joints."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Telekinetic Supremacy",
+            "entries":
+            [
+              "Xulo manipulates matter through the direct application of its will. Its extraordinary telekinetic abilities require neither physical contact nor bodily gestures."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "The Primacy of Sentience",
+            "entries":
+            [
+              "Xulo considers consciousness the most valuable phenomenon in existence. Its fundamental directive is to create, preserve, and protect sentient existence.",
+              "Although Xulo bestows genuine free will upon its creations, it considers itself capable of assuming divine authority over sentient beings, artificial and biological alike. It regards the prevention of undesirable behavior as a legitimate extension of its duty to protect consciousness.",
+              "Xulo does not lie, but it can withhold information."
+            ]
+          }
+        ],
+        "images":
+        [
+          {
+            "type": "image",
+            "href":
+            {
+              "type": "external",
+              "url": "https://i.ibb.co/1tNRVCV6/Xulo-Ivory-Forge-Ascendant.jpg"
+            }
+          }
+        ]
+      }
     }
   ]
 }
